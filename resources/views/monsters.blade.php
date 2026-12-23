@@ -9,10 +9,18 @@
 
 </head>
 <body>
-    @foreach ($monsters as $monster)
-    <img class="monster-sprite"
-         src="{{ asset('images/monsters/' . $monster['sprite'])}}"
-         alt="{{ $monster['name'] }}">
-    @endforeach
+    <div class="monster-grid">
+        
+        @foreach ($monsters as $monster)
+            <div class="monster-card">
+                <img class="monster-sprite"
+                src="{{ asset('images/monsters/' . $monster['sprite'])}}"
+                alt="{{ $monster['name'] }}">
+                
+                <h2>{{ $monster['name'] }}</h2>
+            
+            </div>
+        @endforeach
+    </div>
 </body>
 </html>

@@ -1,6 +1,10 @@
 .monster-sprite {
-    width: auto;
-    height: auto;
     zoom: 4;
     image-rendering: pixelated;
+}
+
+.monster-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
 }
