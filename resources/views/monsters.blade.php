@@ -9,6 +9,10 @@
 
 </head>
 <body>
-        <img class="monster-sprite" src="{{ asset('images/monsters/voidlings/void_001.png') }}"alt="Voidling">
+    @foreach ($monsters as $monster)
+    <img class="monster-sprite"
+         src="{{ asset('images/monsters/' . $monster['sprite'])}}"
+         alt="{{ $monster['name'] }}">
+    @endforeach
 </body>
 </html>
