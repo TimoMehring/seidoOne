@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monster Preview</title>
+
+<link rel="stylesheet" href="{{ asset('css/monsters.css') }}">
+
+</head>
+<body>
+        <img class="monster-sprite" src="{{ asset('images/monsters/voidlings/void_001.png') }}"alt="Voidling">
+</body>
+</html>
