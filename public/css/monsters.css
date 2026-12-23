@@ -1,5 +1,6 @@
 .monster-sprite {
-    width: 128px;
+    width: auto;
     height: auto;
+    zoom: 4;
     image-rendering: pixelated;
 }

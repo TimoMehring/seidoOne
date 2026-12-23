@@ -17,6 +17,23 @@ Route::get('/monsters', function () {
             'name' => 'Voidling 002',
             'sprite' => 'voidlings/void_002.png',
         ],
+        [
+            'name' => 'Voidling 003',
+            'sprite' => 'voidlings/void_003.png',
+        ],
+        [
+            'name' => 'Plant 001',
+            'sprite' => 'plants/plant_001.png',
+        ],
+        [
+            'name' => 'Plant 002',
+            'sprite' => 'plants/plant_002.png',
+        ],
+        [
+            'name' => 'Plant 003',
+            'sprite' => 'plants/plant_003.png',
+        ],
+        
     ];
 
     return view('monsters', ['monsters' => $monsters,]);
