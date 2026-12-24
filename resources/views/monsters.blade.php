@@ -14,10 +14,10 @@
         @foreach ($monsters as $monster)
             <div class="monster-card">
                 <img class="monster-sprite"
-                src="{{ asset('images/monsters/' . $monster['sprite'])}}"
-                alt="{{ $monster['name'] }}">
-                
-                <h2>{{ $monster['name'] }}</h2>
+                src="{{ asset('images/monsters/' . $monster->sprite)}}"
+                alt="{{ $monster->name }}">
+
+                <h2>{{ $monster->name }}</h2>
             
             </div>
         @endforeach

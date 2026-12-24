@@ -1,6 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Game\Monster;
 
 Route::get('/', function () {
     return view('welcome');
@@ -9,31 +10,12 @@ Route::get('/', function () {
 Route::get('/monsters', function () {
 
     $monsters = [
-        [
-            'name' => 'Voidling 001',
-            'sprite' => 'voidlings/void_001.png',
-        ],
-        [
-            'name' => 'Voidling 002',
-            'sprite' => 'voidlings/void_002.png',
-        ],
-        [
-            'name' => 'Voidling 003',
-            'sprite' => 'voidlings/void_003.png',
-        ],
-        [
-            'name' => 'Plant 001',
-            'sprite' => 'plants/plant_001.png',
-        ],
-        [
-            'name' => 'Plant 002',
-            'sprite' => 'plants/plant_002.png',
-        ],
-        [
-            'name' => 'Plant 003',
-            'sprite' => 'plants/plant_003.png',
-        ],
-        
+        new Monster('Voidling 001', 'voidlings/void_001.png'),
+        new Monster('Voidling 002', 'voidlings/void_002.png'),
+        new Monster('Voidling 003', 'voidlings/void_003.png'),
+        new Monster('Plant 001', 'plants/plant_001.png'),
+        new Monster('Plant 002', 'plants/plant_002.png'),
+        new Monster('Plant 003', 'plants/plant_003.png'),
     ];
 
     return view('monsters', ['monsters' => $monsters,]);
