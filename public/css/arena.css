@@ -1,0 +1,25 @@
+.enemy-team,
+.player-team {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    text-align: center;
+}
+
+.monster-sprite {
+    image-rendering: pixelated;
+    zoom: 4;
+}
+
+.arena {
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+
+.enemy-team .monster-active {
+    transform: translateY(40px);
+}
+
+.player-team .monster-active {
+    transform: translateY(-40px);
+}
